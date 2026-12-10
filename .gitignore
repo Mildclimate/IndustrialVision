@@ -1,0 +1,49 @@
+# ---- 构建产物 ----
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.app/
+*.o
+*.a
+*.dylib
+*.dSYM/
+
+# ---- 打包产物 ----
+release/
+*.dmg
+*.pkg
+*.zip
+
+# ---- 工具缓存 ----
+.cache/
+.clangd/
+.ccls-cache/
+.qt/
+
+# ---- IDE / 编辑器 ----
+.idea/
+.vscode/*
+!.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+*.user
+*.swp
+*~
+
+# ---- macOS ----
+.DS_Store
+._*
+
+# ---- 本地数据与凭证（禁止提交）----
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.env
+.env.*
